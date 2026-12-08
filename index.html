@@ -1,292 +1,50 @@
 <!doctype html>
 <html lang="ko">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>가을의 단비</title>
-    <link rel="stylesheet" href="./style/style.css" />
-    <script src="./js/script.js" defer></script>
-  </head>
-
-  <body>
-    <main class="board">
-      <!-- 첫 번째 줄 -->
-
-      <div class="strip strip-1" aria-label="공릉천 · 다리 · 평화의 공원 · 계곡 — 양방향 순환" tabindex="0">
-        <button class="print" data-key="departure" aria-label="버스 창가 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="bridge" aria-label="햇살이 비치는 다리 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="camera" aria-label="카메라를 든 가을 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="danbi" aria-label="단비의 시선 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="picnic" aria-label="함께하는 도시락 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="lcd" aria-label="무릎 위 디카 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="reflection" aria-label="계곡의 반영 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="leaves" aria-label="물 위의 낙엽 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="cat" aria-label="숲의 고양이 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="river" aria-label="강가의 풍경 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-      </div>
-
-      <!-- 두 번째 줄 -->
-
-      <div class="strip strip-2" aria-label="인왕산 · 숲과 두 사람 — 양방향 순환" tabindex="0">
-        <button class="print" data-key="portrait" aria-label="인물 클로즈업 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <!-- 왼쪽 영화제 초대장 -->
-
-        <article class="print info-print info-left" aria-label="상영 정보">
-          <div class="info-kicker">D-VISION FILM FESTIVAL</div>
-
-          <div class="screen-date">
-            <span>2026</span>
-            <strong>12.18</strong>
-            <small>FRIDAY · 18:00</small>
-          </div>
-
-          <div class="info-bottom">
-            <span class="info-label">LOCATION</span>
-            <span class="venue">신촌 서울살롱</span>
-          </div>
-        </article>
-
-        <!-- 중앙 영화 제목 -->
-
-        <button class="print hero" data-key="together" aria-label="인왕산의 두 사람 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-
-            <div class="wordmark">
-              <span class="eyebrow"> D-VISION ORIGINAL FILM </span>
-
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="-90 -80 4720 1300" role="img" aria-label="가을의 단비">
-                <g fill="#fff9e9" stroke="#fff9e9" stroke-width="10" stroke-linejoin="round">
-                  <path
-                    d="M513 343Q513 292 453.5 238.5Q394 185 320.5 153.5Q247 122 198 122Q174 122 174 137Q174 144 180 145Q229 156 281.5 173.5Q334 191 378 219Q415 243 446.5 278.5Q478 314 478 348Q478 365 462 374Q380 416 310 416Q299 416 273 412Q242 429 242 443Q242 444 245 450Q370 450 478 402Q513 387 513 343ZM872 132 712 124Q712 -41 698 -130Q695 -147 687 -147Q682 -147 682 -129Q682 -102 681.0 -49.5Q680 3 680 30L679 586Q679 603 677 611Q670 648 649.0 680.5Q628 713 597 727Q573 739 573 749Q573 757 587 757Q592 757 598 755Q647 745 681.5 709.0Q716 673 716 625Q716 624 713 144L856 166Q864 167 872.5 157.5Q881 148 881.0 140.0Q881 132 872 132Z"
-                    transform="translate(0 980) scale(1.04 -1.04)"
-                  />
-                  <path
-                    d="M715 567Q715 457 561 457Q506 457 466.5 488.5Q427 520 427 574Q427 613 461.0 645.0Q495 677 539 694Q543 695 559.0 699.5Q575 704 583 708Q578 714 544.5 719.0Q511 724 511 736Q511 746 549 746Q572 746 615.5 732.0Q659 718 659 701Q659 691 641 691Q632 691 624 694Q617 689 595.0 684.0Q573 679 567 676Q540 664 521.5 654.0Q503 644 483.0 622.5Q463 601 463 578Q463 539 492.5 513.5Q522 488 561 488Q680 488 680 571Q680 584 670.5 592.5Q661 601 650.0 604.5Q639 608 629.5 614.0Q620 620 620 629Q620 642 638 642Q644 642 647 641Q681 632 698.0 615.5Q715 599 715 567ZM725 227Q725 214 712.0 199.5Q699 185 682.0 174.5Q665 164 647.0 153.5Q629 143 619 139Q645 146 664 146Q699 146 709 127Q709 126 712 119L716 112Q716 94 626.0 39.0Q536 -16 532 -26Q535 -43 560.5 -57.0Q586 -71 605 -71Q618 -71 640 -61L663 -51Q674 -51 685.5 -56.0Q697 -61 697 -70Q697 -81 656.5 -92.5Q616 -104 599 -104Q565 -104 529.0 -79.5Q493 -55 493 -22Q514 1 541.0 20.0Q568 39 611.0 63.0Q654 87 667 95Q675 103 675 110Q675 119 652 119Q617 119 534.0 84.5Q451 50 449 50Q425 50 425 65Q425 70 436 76Q462 89 517.0 112.5Q572 136 627.5 169.0Q683 202 683 219Q683 230 652 230Q588 230 485 192Q480 190 457.0 180.0Q434 170 414.5 162.5Q395 155 390 155Q368 155 368 172Q368 182 383 188Q446 214 481.0 227.0Q516 240 571.5 252.5Q627 265 676 265Q696 265 710.5 255.5Q725 246 725 227ZM908 391Q907 377 786.0 304.0Q665 231 643 231Q633 231 633 237Q633 244 649 249Q688 267 748.0 311.5Q808 349 845 384Q823 386 812 386Q731 386 600.5 364.0Q470 342 390 326Q194 290 161 290Q139 290 116.5 300.0Q94 310 94 329Q94 340 106 340Q111 340 138.0 330.0Q165 320 184 320Q218 320 257.5 326.0Q297 332 350.5 343.5Q404 355 423 358Q512 377 638.0 397.5Q764 418 855 418Q885 418 890.0 415.5Q895 413 908 391Z"
-                    transform="translate(890 1000) scale(1.02 -1.02)"
-                  />
-                  <path
-                    d="M545 395Q545 393 539 369Q528 324 507.5 302.0Q487 280 443 268Q403 257 376 257Q316 257 271.0 286.0Q226 315 226 372Q226 399 236.5 421.0Q247 443 268.0 458.5Q289 474 307.5 483.5Q326 493 354 504Q378 514 387 523Q386 523 351.5 533.5Q317 544 317 551Q317 561 357 561Q376 561 422.0 547.5Q468 534 468 521Q468 515 442.0 511.0Q416 507 409 503Q400 498 375.5 487.0Q351 476 335.0 467.0Q319 458 300.5 444.5Q282 431 272.5 413.5Q263 396 263 376Q263 338 299.5 313.5Q336 289 376 289Q492 289 503 372Q503 376 505.5 387.0Q508 398 508 404Q508 422 476.5 443.0Q445 464 445 470.0Q445 476 456 476Q483 476 514.0 449.0Q545 422 545 395ZM736 625Q736 513 734.0 308.5Q732 104 732 38Q732 -65 718 -130Q715 -147 707 -147Q702 -147 702 -129Q702 -79 701.0 20.5Q700 120 700 170Q610 147 531.5 126.0Q453 105 359.5 89.5Q266 74 187 74Q156 74 125.0 83.0Q94 92 94 116Q94 127 106 127Q107 127 112 126L116 125Q162 108 200 108Q326 108 432.0 127.0Q538 146 700 188L699 586Q699 614 693 639Q686 671 660.5 694.0Q635 717 614.0 729.5Q593 742 593 749Q593 757 607 757Q612 757 618 755Q667 745 701.5 709.0Q736 673 736 625Z"
-                    transform="translate(1810 980) scale(0.79 -0.79)"
-                  />
-                  <path
-                    d="M675 390Q673 387 646 369Q596 339 459.0 311.0Q322 283 251 283Q225 283 206.0 297.5Q187 312 187 338Q187 352 190 364Q195 383 259.5 431.5Q324 480 367 506Q301 489 260 489Q233 489 225 493Q215 498 205.0 510.0Q195 522 195 532Q195 539 199 543Q236 525 284 525Q317 525 357.0 533.5Q397 542 429.5 553.0Q462 564 499 576Q511 571 511 563Q511 554 495.5 546.5Q480 539 473 538Q447 527 343.5 453.5Q240 380 229 363Q222 352 222 344Q222 330 238.5 321.0Q255 312 270 312Q416 312 644 386Q663 393 671 393ZM706 -74Q706 -95 654.5 -107.5Q603 -120 570 -120Q544 -120 524.0 -113.5Q504 -107 490.0 -95.5Q476 -84 461.5 -68.0Q447 -52 432 -32Q417 -15 377 14Q374 16 374 18Q374 21 382.0 24.5Q390 28 394 28Q415 28 437.0 9.0Q459 -10 476.0 -29.5Q493 -49 521.0 -63.0Q549 -77 587 -77Q618 -77 640 -66L663 -55Q674 -55 685.5 -60.0Q697 -65 706 -74ZM903 330Q903 322 896.0 318.5Q889 315 875.5 313.5Q862 312 860 312Q849 311 780 294Q710 277 690 246Q657 233 634.5 225.0Q612 217 604 217Q594 217 594.0 222.0Q594 227 612.5 236.5Q631 246 657.0 256.0Q683 266 683 266Q679 316 678.0 367.5Q677 419 678.0 497.0Q679 575 679 598Q679 634 662.5 663.0Q646 692 626.0 706.5Q606 721 589.5 732.5Q573 744 573 749Q573 757 587 757Q592 757 598 755Q647 745 681.5 709.0Q716 673 716 625Q716 580 714.0 498.0Q712 416 712 390Q710 324 697 273L780 311L760 323Q838 351 880 351Q903 351 903 330Z"
-                    transform="translate(2540 1000) scale(1.04 -1.04)"
-                  />
-                  <path
-                    d="M410 68Q393 68 374.0 85.0Q355 102 340.0 125.5Q325 149 311.0 173.0Q297 197 290 212Q280 212 272.0 217.5Q264 223 264 232Q264 243 280 251Q315 268 464 301Q464 318 465.0 353.0Q466 388 466 406Q466 445 460.0 457.0Q454 469 422 488Q412 494 412 502Q412 515 430 515Q438 515 444 512Q470 501 483.0 484.5Q496 468 498.5 451.5Q501 435 501 403V309Q501 303 499.0 289.5Q497 276 497 273Q476 68 410 68ZM462 272Q327 242 314 228Q318 201 350.0 151.5Q382 102 403 102Q443 102 462 272ZM201 112Q187 112 187 125Q187 132 198.5 144.5Q210 157 212 162Q228 200 228 288Q228 370 195 393Q184 401 166.5 401.5Q149 402 136 401Q131 401 126.5 404.5Q122 408 122 413Q122 421 132.5 426.5Q143 432 152 432Q262 432 262 317Q262 285 259.0 246.0Q256 207 241.0 159.5Q226 112 201 112ZM740 625Q740 513 738.0 308.5Q736 104 736 38Q736 -42 722 -130Q719 -147 711 -147Q706 -147 706 -129Q706 -79 705.0 30.0Q704 139 704 188L703 586Q703 619 696 639Q674 703 621 727Q597 739 597 749Q597 757 611 757Q616 757 622 755Q671 745 705.5 709.0Q740 673 740 625Z"
-                    transform="translate(3480 980) scale(1.04 -1.04)"
-                  />
-                </g>
-              </svg>
-
-              <span class="tag"> 그리고, 우리들의 이야기 </span>
-            </div>
-          </div>
-
-          <div class="borderline">
-            <span>2026. 12. 18</span>
-            <span>단편영화 &nbsp; 가을의 단비</span>
-          </div>
-        </button>
-
-        <!-- 오른쪽 영화제 초대장 -->
-
-        <article class="print info-print info-right" aria-label="주최 및 문의">
-          <div class="info-kicker">PRESENTED BY</div>
-
-          <div class="credit">
-            <span class="info-label"> 주최 · 주관 · 후원 </span>
-
-            <strong>D-VISION</strong>
-
-            <small>FILM FESTIVAL</small>
-          </div>
-
-          <div class="info-bottom">
-            <span class="info-label">CONTACT</span>
-
-            <a href="mailto:msh061130@gmail.com"> msh061130@gmail.com </a>
-          </div>
-        </article>
-
-        <button class="print" data-key="mountain" aria-label="나란히 앉은 두 사람 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="pine" aria-label="산과 소나무 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="viewfinder" aria-label="디카 너머의 산 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="branches" aria-label="소나무 사이의 산 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="woods" aria-label="인왕산의 숲길 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="maple" aria-label="가을 단풍 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-      </div>
-
-      <!-- 세 번째 줄 -->
-
-      <div class="strip strip-3" aria-label="물푸레 · 실내와 요리 — 양방향 순환" tabindex="0">
-        <button class="print" data-key="tabletop" aria-label="물푸레의 식탁 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="meal" aria-label="함께하는 한 끼 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="flower" aria-label="꽃주먹밥을 내려놓는 손 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="ingredients" aria-label="꽃주먹밥 재료 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="eaves" aria-label="처마와 불빛 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="rain" aria-label="빗속 마당 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="dinner" aria-label="물푸레의 한 상 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-
-        <button class="print" data-key="rainroof" aria-label="물푸레 마당의 고양이 영상 확대">
-          <div class="window">
-            <video loop muted playsinline preload="none"></video>
-          </div>
-          <div class="borderline"></div>
-        </button>
-      </div>
-    </main>
-
-    <!-- 영상 확대 화면 -->
-
-    <div class="viewer" role="dialog" aria-label="선택한 영화 장면">
-      <video loop muted playsinline></video>
-
-      <span class="viewmark"> 가을의 단비 &nbsp;·&nbsp; 2026.12.18 </span>
-
-      <button class="exit" aria-label="포스터로 돌아가기">×</button>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#272b1e">
+  <title>가을의 단비 | D-VISION</title>
+  <link rel="stylesheet" href="style/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="poster" aria-label="가을의 단비 인터랙티브 영화 포스터">
+    <h1 class="film-title"><span class="title-first">가을의</span><span class="title-last">단비</span></h1>
+    <div class="film-meta">
+      <span>D-VISION</span>
+      <span>SHORT FILM SCREENING</span>
     </div>
-  </body>
+    <div class="date" aria-label="2026년 12월 18일 금요일">
+      <span class="year">2026</span><span>12.18</span><small>FRI</small>
+    </div>
+    <div class="scenes">
+    <button class="scene" type="button" data-slot="0" data-scene="bridge" aria-label="다리 위 투샷 — 현재 메인 영상" tabindex="-1" aria-current="true">
+      <video src="assets/videos/다리 위 투샷.mp4" muted loop playsinline preload="auto" autoplay disablepictureinpicture></video>
+    </button>
+    <button class="scene" type="button" data-slot="1" data-scene="bus" aria-label="가을의 버스 — 메인 영상으로 보기" >
+      <video data-src="assets/videos/가을의 버스.mp4" muted loop playsinline preload="none"  disablepictureinpicture></video>
+    </button>
+    <button class="scene" type="button" data-slot="2" data-scene="camera" aria-label="가을의 카메라 — 메인 영상으로 보기" >
+      <video data-src="assets/videos/가을의 카메라.mp4" muted loop playsinline preload="none"  disablepictureinpicture></video>
+    </button>
+    <button class="scene" type="button" data-slot="3" data-scene="water" aria-label="공릉천 투샷 — 메인 영상으로 보기" >
+      <video data-src="assets/videos/공릉천 투샷.mp4" muted loop playsinline preload="none"  disablepictureinpicture></video>
+    </button>
+    <button class="scene" type="button" data-slot="4" data-scene="mountain" aria-label="인왕산 투샷 — 메인 영상으로 보기" >
+      <video data-src="assets/videos/인왕산 투샷.mp4" muted loop playsinline preload="none"  disablepictureinpicture></video>
+    </button>
+    </div>
+    <div class="shade" aria-hidden="true"></div>
+    <p class="tagline">나만의 시선으로, 세상을 바라보기 시작했다.</p>
+    <footer class="screening">
+      <span class="screening-label">D-VISION 상영회</span>
+      <span class="screening-details"><time datetime="2026-12-18T18:00:00+09:00">18:00</time><i aria-hidden="true"></i>신촌 서울살롱</span>
+    </footer>
+    <p class="hint">다른 장면을 눌러 영화를 만나보세요.</p>
+    <button type="button" class="motion-toggle" aria-label="영상 일시정지" title="영상 일시정지"><span aria-hidden="true">Ⅱ</span></button>
+    <p class="sr-only" role="status" id="scene-status"></p>
+    <noscript><p class="nojs">장면을 전환하려면 JavaScript를 활성화해 주세요.</p></noscript>
+  </main>
+</body>
 </html>
