@@ -1,50 +1,156 @@
 <!doctype html>
 <html lang="ko">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#272b1e">
-  <title>가을의 단비 | D-VISION</title>
-  <link rel="stylesheet" href="style/style.css">
-  <script src="js/script.js" defer></script>
-</head>
-<body>
-  <main class="poster" aria-label="가을의 단비 인터랙티브 영화 포스터">
-    <h1 class="film-title"><span class="title-first">가을의</span><span class="title-last">단비</span></h1>
-    <div class="film-meta">
-      <span>D-VISION</span>
-      <span>SHORT FILM SCREENING</span>
-    </div>
-    <div class="date" aria-label="2026년 12월 18일 금요일">
-      <span class="year">2026</span><span>12.18</span><small>FRI</small>
-    </div>
-    <div class="scenes">
-    <button class="scene" type="button" data-slot="0" data-scene="bridge" aria-label="다리 위 투샷 — 현재 메인 영상" tabindex="-1" aria-current="true">
-      <video src="assets/videos/다리 위 투샷.mp4" muted loop playsinline preload="auto" autoplay disablepictureinpicture></video>
-    </button>
-    <button class="scene" type="button" data-slot="1" data-scene="bus" aria-label="가을의 버스 — 메인 영상으로 보기" >
-      <video data-src="assets/videos/가을의 버스.mp4" muted loop playsinline preload="none"  disablepictureinpicture></video>
-    </button>
-    <button class="scene" type="button" data-slot="2" data-scene="camera" aria-label="가을의 카메라 — 메인 영상으로 보기" >
-      <video data-src="assets/videos/가을의 카메라.mp4" muted loop playsinline preload="none"  disablepictureinpicture></video>
-    </button>
-    <button class="scene" type="button" data-slot="3" data-scene="water" aria-label="공릉천 투샷 — 메인 영상으로 보기" >
-      <video data-src="assets/videos/공릉천 투샷.mp4" muted loop playsinline preload="none"  disablepictureinpicture></video>
-    </button>
-    <button class="scene" type="button" data-slot="4" data-scene="mountain" aria-label="인왕산 투샷 — 메인 영상으로 보기" >
-      <video data-src="assets/videos/인왕산 투샷.mp4" muted loop playsinline preload="none"  disablepictureinpicture></video>
-    </button>
-    </div>
-    <div class="shade" aria-hidden="true"></div>
-    <p class="tagline">나만의 시선으로, 세상을 바라보기 시작했다.</p>
-    <footer class="screening">
-      <span class="screening-label">D-VISION 상영회</span>
-      <span class="screening-details"><time datetime="2026-12-18T18:00:00+09:00">18:00</time><i aria-hidden="true"></i>신촌 서울살롱</span>
-    </footer>
-    <p class="hint">다른 장면을 눌러 영화를 만나보세요.</p>
-    <button type="button" class="motion-toggle" aria-label="영상 일시정지" title="영상 일시정지"><span aria-hidden="true">Ⅱ</span></button>
-    <p class="sr-only" role="status" id="scene-status"></p>
-    <noscript><p class="nojs">장면을 전환하려면 JavaScript를 활성화해 주세요.</p></noscript>
-  </main>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>가을의 단비</title>
+    <!-- CSS 연결 -->
+    <link rel="stylesheet" href="./style/style.css" />
+    <!-- jQuery CDN 연결 -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- JavaScript 연결 -->
+    <script src="./js/script.js" defer></script>
+  </head>
+  <body>
+    <main aria-label="가을의 단비 영화 상영회" class="poster" data-power="off">
+      <!-- 전원 버튼 -->
+      <div class="power-start">
+        <button aria-describedby="power-hint" aria-label="카메라 전원 켜기" class="power-button" type="button">
+          <svg
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-width="1.8"
+            viewBox="0 0 32 32"
+          >
+            <path d="M16 4v11"></path>
+            <path d="M9 8a12 12 0 1 0 14 0"></path>
+          </svg>
+        </button>
+        <p id="power-hint">버튼을 눌러<br />카메라를 작동시키세요.</p>
+      </div>
+      <!-- 메인 영상과 썸네일 -->
+      <section aria-label="다섯 개의 영화 장면" class="scene-field">
+        <button
+          aria-current="true"
+          aria-label="가을의 버스"
+          class="scene"
+          data-caption="떠나는 길"
+          data-id="bus"
+          data-name="가을의 버스"
+          data-number="01"
+          data-slot="0"
+          tabindex="-1"
+          type="button"
+        >
+          <span class="frame">
+            <video loop="" muted="" playsinline="" preload="auto" src="assets/videos/가을의 버스.mp4"></video>
+            <span aria-hidden="true" class="copy-shade"></span>
+            <span aria-hidden="true" class="scene-copy">
+              <span class="copy-main">정해진 길 너머.</span>
+              <span class="copy-sub">정해진 길에서 조금 벗어나 보기로 했다.</span>
+            </span>
+            <span aria-hidden="true" class="camera-hud">
+              <span class="hud-left">
+                <span class="hud-top">
+                  <span class="osd-symbol osd-mode" aria-hidden="true"></span>
+                  <span class="hud-quality hud-readout"><span>5M</span></span>
+                  <span class="osd-symbol osd-flash" aria-hidden="true"></span>
+                  <span class="hud-ev"
+                    ><span class="osd-symbol osd-ev" aria-hidden="true"></span
+                    ><span class="hud-readout">0.0</span></span
+                  ></span
+                >
+                <span class="hud-iso"
+                  ><span class="hud-readout">ISO</span><span class="hud-readout">AUTO</span>
+                  <span class="osd-symbol osd-sun" aria-hidden="true"></span></span
+              ></span>
+              <span class="hud-right">
+                <span class="hud-top">
+                  <span class="osd-symbol osd-battery" aria-hidden="true"></span>
+                  <span class="osd-symbol osd-sd" aria-hidden="true"></span>
+                  <svg class="hud-icon" fill="currentColor" viewBox="0 0 18 14">
+                    <path class="hud-play" d="M5 1.5 15 7 5 12.5Z"></path>
+                    <path class="hud-pause" d="M4 2h3v10H4z M11 2h3v10h-3z"></path>
+                  </svg>
+                  <span class="hud-count hud-readout">01/05</span></span
+                ><span class="hud-time hud-readout">00:00</span>
+              </span>
+            </span>
+          </span>
+          <span aria-hidden="true" class="frame-no">01</span>
+        </button>
+        <div aria-hidden="true" class="lcd-startup"><span>Welcome</span></div>
+      </section>
+      <!-- 영화 소개와 상영 정보 -->
+      <div class="info-panel">
+        <header class="title-block">
+          <div class="brand-row">
+            <div class="eyebrow">D-VISION <span>디비전 영화제</span></div>
+            <div class="venue">
+              <svg aria-hidden="true" class="venue-pin" viewBox="0 0 16 20">
+                <path
+                  d="M8 0a7 7 0 0 0-7 7c0 4 7 13 7 13s7-9 7-13a7 7 0 0 0-7-7Zm0 10a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z"
+                  fill="currentColor"
+                ></path></svg
+              >신촌 서울살롱
+            </div>
+          </div>
+          <h1><img alt="가을의 단비" class="title-logo" src="assets/title.png" /></h1>
+          <p class="title-sub">
+            <span class="logline-line">정해진 길만 걸어온 가을.</span
+            ><span class="logline-line">카메라 하나를 들고 떠난 길에서 단비를 만나</span
+            ><span class="logline-line">처음으로 자신의 시선을 찾아간다.</span>
+          </p>
+        </header>
+        <aside class="event">
+          <div class="event-kicker"><span>2026 디비전 영화제</span><span class="section-ko">SCREENING</span></div>
+          <div class="screening-schedule">
+            <div class="date-line">
+              <div class="date"><time datetime="2026-12-18T18:00:00+09:00">12.18</time></div>
+              <div class="day"><span>금요일</span><span class="event-time">18:00</span></div>
+            </div>
+          </div>
+          <p class="admission-note">지각 시 입장에 제한이 있을 수 있습니다.</p>
+        </aside>
+        <div class="archive-block">
+          <div class="strip-label">
+            <span class="archive-heading"
+              ><strong>가을이의 기록</strong
+              ><span class="bgm-heading-controls"
+                ><small>MEMORY</small
+                ><button
+                  class="bgm-toggle"
+                  type="button"
+                  aria-label="배경음악 끄기"
+                  aria-pressed="true"
+                  title="배경음악 끄기"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M3 9h4l5-4v14l-5-4H3z" />
+                    <g class="bgm-wave"><path d="M15 9a4 4 0 0 1 0 6M18 6a8 8 0 0 1 0 12" /></g>
+                    <path class="bgm-cross" d="m16 9 5 6m0-6-5 6" />
+                  </svg></button></span></span
+            ><span class="archive-hint">아래 영상으로 장면을 선택하세요.</span>
+          </div>
+          <footer class="film-caption">
+            <div class="scene-index"><strong id="scene-number">01</strong><span> / 05</span></div>
+            <span id="scene-caption">떠나는 길</span
+            ><button aria-label="영상 일시정지" class="motion-toggle" type="button">일시정지</button
+            ><span class="sr-only" id="scene-name">가을의 버스</span>
+          </footer>
+        </div>
+      </div>
+      <p class="sr-only" id="scene-status" role="status"></p>
+    </main>
+  </body>
 </html>
